@@ -1,0 +1,12 @@
+# React
+node_modules/
+build/
+dist/
+.next/
+
+# Vite
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
